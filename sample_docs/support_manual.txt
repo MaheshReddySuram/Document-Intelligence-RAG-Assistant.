@@ -1,0 +1,6 @@
+The document assistant retrieves relevant document chunks before producing an answer. This reduces unsupported answers by grounding the response in retrieved context.
+
+Documents should be split into smaller chunks before indexing. Smaller chunks improve retrieval because the search step can match a user question to a focused section of text.
+
+When an answer is generated, the system should return the retrieved source context so a user can verify where the answer came from.
+

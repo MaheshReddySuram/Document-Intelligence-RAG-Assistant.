@@ -1,0 +1,6 @@
+Warehouse records must be validated before they are published to reporting dashboards. Product identifiers, order status values, inventory quantities, and warehouse location codes should be checked for missing values and invalid formats.
+
+Duplicate inventory records should be flagged during validation. The data team should compare product identifier, warehouse location, received date, and order reference before keeping the most recent valid record.
+
+Inventory movement reports should be generated from curated data tables, not from raw landing files. Curated tables must include product availability, order status, quantity changes, and timestamp fields.
+

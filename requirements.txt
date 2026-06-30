@@ -1,0 +1,2 @@
+# This demo uses the Python standard library only.
+# Optional production extensions: langchain, chromadb, sentence-transformers, fastapi.
